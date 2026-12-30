@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Silikon Arşiv — Dönemine Damga Vuran Teknolojik Cihazlar</title>
+  <meta name="description" content="1975'ten 2007'ye bilişim, ses, oyun ve mobil kültürünü dönüştüren 8 ikonik cihazın küratörlü dijital müzesi.">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('silikon-arsiv-theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid-layer" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Ana gezinme">
+      <div class="container">
+        <a class="navbar-brand brand-mark d-flex align-items-center gap-2" href="index.html">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Silikon Arşiv</span>
+          <span class="brand-tag">EST. 1975</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button
+            type="button"
+            id="themeToggle"
+            class="theme-toggle-btn"
+            aria-label="Açık veya koyu temaya geç"
+            aria-pressed="false"
+            title="Tema Değiştir"
+          >
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label d-none d-sm-inline">Koyu</span>
+          </button>
+
+          <button
+            class="navbar-toggler custom-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Menüyü aç veya kapat"
+          >
+            <span class="toggler-line"></span>
+            <span class="toggler-line"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2 justify-content-lg-center" id="mainNav">
+          <ul class="navbar-nav nav-pill-group gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Ana Sayfa</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="zaman-cizelgesi.html">Zaman Çizelgesi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="blp107-arsivi.html">BLP107 Arşivi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="hakkinda.html">Hakkında</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-end g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="eyebrow-badge mb-4">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>Küratörlü Teknoloji Müzesi</span>
+              <span class="eyebrow-sep">/</span>
+              <span>BLP107</span>
+            </div>
+
+            <h1 class="hero-title mb-4">
+              Dönemine damga vuran, bugünü <span class="accent-text">şekillendiren</span> cihazlar.
+            </h1>
+
+            <p class="hero-desc mb-4">
+              Kişisel bilgisayarların ilk anahtarlarından cebe sığan dokunmatik ekran devrimine kadar;
+              dijital kültürün hafızasını oluşturan efsane donanımlar tek bir editoryal arşivde.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 hero-actions">
+              <a href="#koleksiyon" class="btn btn-accent js-smooth-scroll">
+                Arşivi Keşfet
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14"></path>
+                  <path d="m12 5 7 7-7 7"></path>
+                </svg>
+              </a>
+              <a href="blp107-arsivi.html" class="btn btn-ghost">
+                BLP107 Arşivi
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-meta-grid">
+              <div class="meta-card meta-card-featured">
+                <div class="meta-card-top">
+                  <span class="meta-mono-label">ÖNE ÇIKAN DÖNEM</span>
+                  <span class="meta-index">01 / 04</span>
+                </div>
+                <div class="meta-era-range">1975 — 2007+</div>
+                <p class="meta-era-note mb-0">
+                  Mikroişlemciden çoklu dokunmatiğe uzanan 32 yıllık tasarım ve mühendislik kırılması.
+                </p>
+              </div>
+
+              <div class="meta-card">
+                <span class="meta-mono-label">KOLEKSİYON</span>
+                <div class="meta-stat-value">08</div>
+                <div class="meta-stat-label">İkonik Cihaz</div>
+              </div>
+
+              <div class="meta-card">
+                <span class="meta-mono-label">KAPSAM</span>
+                <div class="meta-stat-value">04</div>
+                <div class="meta-stat-label">Ana Dönem</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="koleksiyon" class="collection-section">
+      <div class="container">
+        <div class="filter-bar mb-4 mb-md-5">
+          <div class="filter-group" role="tablist" aria-label="Cihaz kategorileri">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+              Tümü
+            </button>
+            <button type="button" class="filter-btn" data-filter="bilgisayar" role="tab" aria-selected="false">
+              Bilgisayar
+            </button>
+            <button type="button" class="filter-btn" data-filter="ses-muzik" role="tab" aria-selected="false">
+              Ses &amp; Müzik
+            </button>
+            <button type="button" class="filter-btn" data-filter="oyun" role="tab" aria-selected="false">
+              Oyun
+            </button>
+            <button type="button" class="filter-btn" data-filter="mobil" role="tab" aria-selected="false">
+              Mobil
+            </button>
+          </div>
+
+          <div class="filter-counter" aria-live="polite">
+            <span class="counter-dot" aria-hidden="true"></span>
+            <span class="counter-label">AKTİF CİHAZ:</span>
+            <strong id="activeCount">8</strong>
+            <span class="counter-total">/ 8</span>
+          </div>
+        </div>
+
+        <div id="archiveGrid" class="archive-grid" data-visible-count="8">
+
+          <article class="device-card card-span-7" data-category="bilgisayar" data-code="ARC-01">
+            <a href="cihazlar/altair-8800.html" class="card-link-wrapper" aria-label="Altair 8800 detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">1975</div>
+
+              <div class="card-media-frame media-wide">
+                <img
+                  src="img/altair-8800.jpg"
+                  alt="Altair 8800 mikrobilgisayarı"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-01 // 1975</span>
+                  <span class="fallback-name">ALTAIR 8800</span>
+                  <span class="fallback-sub">img/altair-8800.jpg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">1975</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Bilgisayar</span>
+                  <span class="card-code">ARC-01</span>
+                </div>
+                <h2 class="card-title">Altair 8800</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Kişisel bilgisayar devriminin kıvılcımını ateşleyerek yazılım ve hobi bilişim ekosistemini doğurdu.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-5" data-category="ses-muzik" data-code="ARC-02">
+            <a href="cihazlar/sony-walkman.html" class="card-link-wrapper" aria-label="Sony Walkman TPS-L2 detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">1979</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/sony-walkman.jpeg"
+                  alt="Sony Walkman TPS-L2 taşınabilir kasetçalar"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-02 // 1979</span>
+                  <span class="fallback-name">WALKMAN TPS-L2</span>
+                  <span class="fallback-sub">img/sony-walkman.jpeg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">1979</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Ses &amp; Müzik</span>
+                  <span class="card-code">ARC-02</span>
+                </div>
+                <h2 class="card-title">Sony Walkman TPS-L2</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Müziği oturma odasından çıkarıp sokaklara taşıyarak kişisel dinleme kültürünü yarattı.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-4" data-category="bilgisayar" data-code="ARC-03">
+            <a href="cihazlar/commodore-64.html" class="card-link-wrapper" aria-label="Commodore 64 detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">1982</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/commodore-64.jpg"
+                  alt="Commodore 64 ev bilgisayarı"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-03 // 1982</span>
+                  <span class="fallback-name">COMMODORE 64</span>
+                  <span class="fallback-sub">img/commodore-64.jpg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">1982</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Bilgisayar</span>
+                  <span class="card-code">ARC-03</span>
+                </div>
+                <h2 class="card-title">Commodore 64</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Ulaşılabilir fiyatıyla milyonlarca eve girerek bir kuşağı kodlamaya ve oyunlara başlattı.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-4" data-category="bilgisayar" data-code="ARC-04">
+            <a href="cihazlar/macintosh-128k.html" class="card-link-wrapper" aria-label="Macintosh 128K detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">1984</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/macintosh-128k.jpeg"
+                  alt="Apple Macintosh 128K bilgisayarı"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-04 // 1984</span>
+                  <span class="fallback-name">MACINTOSH 128K</span>
+                  <span class="fallback-sub">img/macintosh-128k.jpeg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">1984</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Bilgisayar</span>
+                  <span class="card-code">ARC-04</span>
+                </div>
+                <h2 class="card-title">Macintosh 128K</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Grafik arayüzü ve fareyi kitleselleştirerek bilgisayarla insan arasındaki dili kökten değiştirdi.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-4" data-category="oyun" data-code="ARC-05">
+            <a href="cihazlar/game-boy.html" class="card-link-wrapper" aria-label="Nintendo Game Boy detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">1989</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/game-boy.jpeg"
+                  alt="Nintendo Game Boy el konsolu"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-05 // 1989</span>
+                  <span class="fallback-name">GAME BOY</span>
+                  <span class="fallback-sub">img/game-boy.jpeg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">1989</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Oyun</span>
+                  <span class="card-code">ARC-05</span>
+                </div>
+                <h2 class="card-title">Nintendo Game Boy</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Dayanıklılığı, pil ömrü ve Tetris ile taşınabilir oyunculuğu herkes için vazgeçilmez kıldı.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-4" data-category="mobil" data-code="ARC-06">
+            <a href="cihazlar/nokia-3310.html" class="card-link-wrapper" aria-label="Nokia 3310 detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">2000</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/nokia-3310.webp"
+                  alt="Nokia 3310 cep telefonu"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-06 // 2000</span>
+                  <span class="fallback-name">NOKIA 3310</span>
+                  <span class="fallback-sub">img/nokia-3310.webp bekleniyor</span>
+                </div>
+                <span class="card-year-badge">2000</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Mobil</span>
+                  <span class="card-code">ARC-06</span>
+                </div>
+                <h2 class="card-title">Nokia 3310</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Efsanevi sağlamlığı, günlerce süren pili ve Yılan oyunuyla mobil çağın pop ikonu oldu.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-4" data-category="ses-muzik" data-code="ARC-07">
+            <a href="cihazlar/ipod.html" class="card-link-wrapper" aria-label="Apple iPod detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">2001</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/ipod.jpeg"
+                  alt="Apple iPod 1. nesil müzik çalar"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-07 // 2001</span>
+                  <span class="fallback-name">APPLE iPOD</span>
+                  <span class="fallback-sub">img/ipod.jpeg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">2001</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Ses &amp; Müzik</span>
+                  <span class="card-code">ARC-07</span>
+                </div>
+                <h2 class="card-title">Apple iPod</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  "Cebinizde 1.000 şarkı" vaadi ve kaydırma tekerleğiyle dijital müzik endüstrisini baştan yazdı.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+          <article class="device-card card-span-4" data-category="mobil" data-code="ARC-08">
+            <a href="cihazlar/iphone-2007.html" class="card-link-wrapper" aria-label="iPhone 1. Nesil detay sayfasını incele">
+              <div class="card-year-watermark" aria-hidden="true">2007</div>
+
+              <div class="card-media-frame">
+                <img
+                  src="img/iphone-2007.avif"
+                  alt="iPhone 1. nesil akıllı telefon"
+                  class="device-img"
+                  loading="lazy"
+                >
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-08 // 2007</span>
+                  <span class="fallback-name">iPHONE 2007</span>
+                  <span class="fallback-sub">img/iphone-2007.avif bekleniyor</span>
+                </div>
+                <span class="card-year-badge">2007</span>
+              </div>
+
+              <div class="card-content">
+                <div class="card-meta-row">
+                  <span class="category-chip">Mobil</span>
+                  <span class="card-code">ARC-08</span>
+                </div>
+                <h2 class="card-title">iPhone 1. Nesil</h2>
+                <p class="card-legend">
+                  <span class="legend-label">Neden Efsane?</span>
+                  Çoklu dokunmatik ekran, mobil web ve müzik çaları tek gövdede birleştirerek modern çağı başlattı.
+                </p>
+                <div class="card-footer-row">
+                  <span class="inspect-btn">İncele <span class="inspect-arrow" aria-hidden="true">→</span></span>
+                </div>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+        <p class="footer-copy mb-0">
+          © 2026 Silikon Arşiv — Koray Sarı <span class="footer-sep">|</span> BLP107 Web Tasarım Temelleri
+        </p>
+        <div class="footer-links d-flex flex-wrap gap-3">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="zaman-cizelgesi.html">Zaman Çizelgesi</a>
+          <a href="blp107-arsivi.html">BLP107 Arşivi</a>
+          <a href="hakkinda.html">Hakkında</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>

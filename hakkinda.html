@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkında — Silikon Arşiv</title>
+  <meta name="description" content="Silikon Arşiv dijital müze projesinin amacı, tasarım yaklaşımı, kullanılan teknolojiler ve kaynakça bilgileri.">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('silikon-arsiv-theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid-layer" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Ana gezinme">
+      <div class="container">
+        <a class="navbar-brand brand-mark d-flex align-items-center gap-2" href="index.html">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Silikon Arşiv</span>
+          <span class="brand-tag">EST. 1975</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Açık veya koyu temaya geç" aria-pressed="false" title="Tema Değiştir">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label d-none d-sm-inline">Koyu</span>
+          </button>
+
+          <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+            <span class="toggler-line"></span>
+            <span class="toggler-line"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2 justify-content-lg-center" id="mainNav">
+          <ul class="navbar-nav nav-pill-group gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+            <li class="nav-item"><a class="nav-link" href="zaman-cizelgesi.html">Zaman Çizelgesi</a></li>
+            <li class="nav-item"><a class="nav-link" href="blp107-arsivi.html">BLP107 Arşivi</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="hakkinda.html">Hakkında</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow-badge mb-3">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Proje Manifestosu</span>
+          <span class="eyebrow-sep">/</span>
+          <span>2026</span>
+        </div>
+        <h1 class="page-title mb-3">Geçmişin donanımı, <span class="accent-text">geleceğin arayüzü.</span></h1>
+        <p class="page-lead mb-0">
+          Dönemine damga vuran cihazları editoryal ve bilgi dolu bir dijital müze konseptiyle sunmak amacıyla geliştirilen küratörlü web projesi.
+        </p>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <article class="glass-panel detail-info-card">
+              <span class="detail-card-kicker">KONSEPT</span>
+              <h2 class="detail-card-title">Neden Silikon Arşiv?</h2>
+              <p class="detail-card-text mb-3">
+                Bugün cebimizde taşıdığımız akıllı telefonlar ve masamızdaki ince bilgisayarlar, yalnızca son birkaç yılın ürünü değil; 1975'te ön panel anahtarlarıyla başlayan uzun bir tasarım ve mühendislik zincirinin halkalarıdır.
+              </p>
+              <p class="detail-card-text">
+                Silikon Arşiv, bu dönüşümü sıradan bir liste yerine yüksek kontrastlı tipografi, kronolojik bağlam ve sade bir müze estetiğiyle yeniden okumayı hedefler. Her cihaz sayfası teknik verilerle kültürel etkiyi bir arada sunar.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-lg-5">
+            <article class="glass-panel detail-info-card">
+              <span class="detail-card-kicker">PROJE KİMLİĞİ</span>
+              <h2 class="detail-card-title">Hazırlayan &amp; Ders Bilgisi</h2>
+              <dl class="mb-0 row g-2 small">
+                <dt class="col-4 font-monospace text-muted">Geliştirici</dt>
+                <dd class="col-8 text-primary mb-2">Koray Sarı</dd>
+                <dt class="col-4 font-monospace text-muted">Kurum</dt>
+                <dd class="col-8 text-primary mb-2">Söğüt MYO — Bilgisayar Programcılığı</dd>
+                <dt class="col-4 font-monospace text-muted">Ders</dt>
+                <dd class="col-8 text-primary mb-2">BLP107 Web Tasarım Temelleri</dd>
+                <dt class="col-4 font-monospace text-muted">Dönem</dt>
+                <dd class="col-8 text-primary mb-0">2026</dd>
+              </dl>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="mb-4">
+          <span class="detail-card-kicker">TEKNİK ALTYAPI</span>
+          <h2 class="section-heading">Kullanılan Teknolojiler</h2>
+        </div>
+
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-panel tech-card">
+              <div class="tech-name">HTML5</div>
+              <p class="tech-role">Semantik sayfa mimarisi ve erişilebilir etiketler.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-panel tech-card">
+              <div class="tech-name">CSS3</div>
+              <p class="tech-role">Değişkenler, glassmorphism ve Bento Grid düzeni.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-panel tech-card">
+              <div class="tech-name">Bootstrap 5</div>
+              <p class="tech-role">Duyarlı grid, navbar ve tablo iskeleti.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-panel tech-card">
+              <div class="tech-name">jQuery</div>
+              <p class="tech-role">Kategori filtreleme, tema kontrolü ve fallback.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-panel tech-card">
+              <div class="tech-name">GitHub Pages</div>
+              <p class="tech-role">Hızlı statik barındırma ve sürüm yönetimi.</p>
+            </div>
+          </div>
+          <div class="col-6 col-md-4 col-lg-2">
+            <div class="glass-panel tech-card">
+              <div class="tech-name">Google Fonts</div>
+              <p class="tech-role">Space Grotesk ve JetBrains Mono tipografisi.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <article class="glass-panel detail-info-card">
+          <span class="detail-card-kicker">ŞEFFAFLIK &amp; NOTLAR</span>
+          <h2 class="detail-card-title">Kaynakça ve Görsel Notu</h2>
+          <ul class="detail-list">
+            <li>Teknik veriler ve çıkış tarihleri; üreticilerin tarihsel dokümantasyonu, Computer History Museum (CHM) arşivleri ve genel ansiklopedik kaynaklar esas alınarak derlenmiştir.</li>
+            <li>Bu sitede anılan marka ve ürün adları (Altair, Sony, Commodore, Apple, Nintendo, Nokia vb.) ilgili hak sahiplerine aittir; yalnızca eğitim ve tanıtım amaçlı yer verilmiştir.</li>
+            <li>Görseller yerel <code>img/</code> klasöründen <code>loading="lazy"</code> özelliğiyle yüklenir; dosya henüz eklenmediğinde tasarım bütünlüğünü koruyan teknik yer tutucu devreye girer.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+        <p class="footer-copy mb-0">© 2026 Silikon Arşiv — Koray Sarı <span class="footer-sep">|</span> BLP107 Web Tasarım Temelleri</p>
+        <div class="footer-links d-flex flex-wrap gap-3">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="zaman-cizelgesi.html">Zaman Çizelgesi</a>
+          <a href="blp107-arsivi.html">BLP107 Arşivi</a>
+          <a href="hakkinda.html">Hakkında</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Altair 8800 (1975) — Silikon Arşiv</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('silikon-arsiv-theme');
+        document.documentElement.setAttribute('data-theme', (saved === 'light' || saved === 'dark') ? saved : 'dark');
+      } catch (e) { document.documentElement.setAttribute('data-theme', 'dark'); }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="bg-grid-layer" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Ana gezinme">
+      <div class="container">
+        <a class="navbar-brand brand-mark d-flex align-items-center gap-2" href="../index.html">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Silikon Arşiv</span>
+          <span class="brand-tag">EST. 1975</span>
+        </a>
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Açık veya koyu temaya geç" aria-pressed="false" title="Tema Değiştir">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            <span class="theme-label d-none d-sm-inline">Koyu</span>
+          </button>
+          <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+            <span class="toggler-line"></span><span class="toggler-line"></span>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse order-lg-2 justify-content-lg-center" id="mainNav">
+          <ul class="navbar-nav nav-pill-group gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Ana Sayfa</a></li>
+            <li class="nav-item"><a class="nav-link" href="../zaman-cizelgesi.html">Zaman Çizelgesi</a></li>
+            <li class="nav-item"><a class="nav-link" href="../blp107-arsivi.html">BLP107 Arşivi</a></li>
+            <li class="nav-item"><a class="nav-link" href="../hakkinda.html">Hakkında</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </main>
+
+  <main>
+    <div class="detail-topbar">
+      <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+        <nav class="archive-breadcrumb" aria-label="Sayfa konumu">
+          <a href="../index.html">Ana Sayfa</a><span>/</span>
+          <a href="../index.html#koleksiyon">Cihaz Arşivi</a><span>/</span>
+          <span class="current">Altair 8800</span>
+        </nav>
+        <a href="../index.html#koleksiyon" class="back-link">← Arşive Dön</a>
+      </div>
+    </div>
+
+    <section class="py-4 py-md-5">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center mb-5">
+          <div class="col-lg-6">
+            <div class="detail-media-card">
+              <div class="card-media-frame">
+                <img src="../img/altair-8800.jpg" alt="Altair 8800 mikrobilgisayarı" class="device-img" loading="lazy">
+                <div class="img-fallback" aria-hidden="true">
+                  <span class="fallback-code">ARC-01 // 1975</span>
+                  <span class="fallback-name">ALTAIR 8800</span>
+                  <span class="fallback-sub">../img/altair-8800.jpg bekleniyor</span>
+                </div>
+                <span class="card-year-badge">1975</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+              <span class="card-code">ARC-01</span>
+              <span class="category-chip">Bilgisayar</span>
+              <span class="card-code">1975</span>
+            </div>
+            <h1 class="detail-title">Altair 8800</h1>
+            <p class="detail-summary mb-0">
+              <em>Popular Electronics</em> dergisinin Ocak 1975 kapağında yer alarak bireysel kullanıcılara ilk kez ulaşılabilir bir bilgisayar kiti sunan ve kişisel bilişim devrimini başlatan öncü makine.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 mb-5">
+          <div class="col-lg-7">
+            <article class="glass-panel detail-info-card">
+              <span class="detail-card-kicker">VERİ TABLOSU</span>
+              <h2 class="detail-card-title">Teknik Özellikler</h2>
+              <div class="archive-table-wrap">
+                <table class="table archive-table mb-0">
+                  <tbody>
+                    <tr><th scope="row">Çıkış Yılı</th><td>1975 (Ocak)</td></tr>
+                    <tr><th scope="row">Üretici</th><td>MITS (Micro Instrumentation and Telemetry Systems)</td></tr>
+                    <tr><th scope="row">İşlemci / Donanım</th><td>Intel 8080, 2 MHz, 8-bit CPU</td></tr>
+                    <tr><th scope="row">Bellek / Depolama</th><td>256 bayt RAM (64 KB'a kadar genişletilebilir)</td></tr>
+                    <tr><th scope="row">Ekran / Ses</th><td>Ön panelde kırmızı LED durum ışıkları (ekran/ses yok)</td></tr>
+                    <tr><th scope="row">Çıkış Fiyatı</th><td>$439 (kit) / $621 (montajlı)</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-5">
+            <article class="glass-panel detail-info-card">
+              <span class="detail-card-kicker">KIRILMA NOKTASI</span>
+              <h2 class="detail-card-title">O Dönemde Neyi Değiştirdi?</h2>
+              <p class="detail-card-text">
+                1970'lerin başında bilgisayarlar yalnızca üniversitelerin ve dev şirketlerin erişebildiği oda büyüklüğünde sistemlerdi. Altair 8800, ev ortamında masa üzerine sığabilen ilk ticari kit olarak donanım meraklılarını bir araya getirdi ve kişisel bilgisayar çağının resmi başlangıcı kabul edildi.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="glass-panel detail-info-card">
+              <span class="detail-card-kicker">ARŞİV NOTLARI</span>
+              <h2 class="detail-card-title">Dikkat Çeken İlginç Detaylar</h2>
+              <ul class="detail-list">
+                <li>Klavye ve monitör içermediği için programlar ön paneldeki geçiş anahtarlarıyla doğrudan ikili (binary) kod olarak girilirdi.</li>
+                <li>Cihazın adını, <em>Star Trek</em> dizisindeki "Altair IV" gezegeninden esinlenen bir editörün kızı önermiştir.</li>
+                <li>Microsoft'un ilk ticari ürünü olan Altair BASIC, doğrudan bu bilgisayar için yazılmıştır.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="glass-panel detail-info-card">
+              <span class="detail-card-kicker">GÜNÜMÜZDEKİ İZİ</span>
+              <h2 class="detail-card-title">Bugüne Etkisi</h2>
+              <p class="detail-card-text">
+                Altair'de kullanılan S-100 veri yolu mimarisi, modern bilgisayarlardaki genişleme yuvaları (PCIe vb.) ve modüler donanım kültürünün atasıdır. Aynı zamanda açık geliştirici topluluklarının doğuşunu tetikleyerek bugünkü yazılım sektörünün temelini atmıştır.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <nav class="device-pager" aria-label="Cihaz geçişi">
+          <a href="#" class="pager-link is-disabled" aria-disabled="true">
+            <span class="pager-dir">← Önceki Cihaz</span>
+            <span class="pager-name">Arşivin İlk Cihazı</span>
+          </a>
+          <a href="sony-walkman.html" class="pager-link is-next">
+            <span class="pager-dir">Sonraki Cihaz →</span>
+            <span class="pager-name">Sony Walkman TPS-L2 (1979)</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+        <p class="footer-copy mb-0">© 2026 Silikon Arşiv — Koray Sarı <span class="footer-sep">|</span> BLP107 Web Tasarım Temelleri</p>
+        <div class="footer-links d-flex flex-wrap gap-3">
+          <a href="../index.html">Ana Sayfa</a>
+          <a href="../zaman-cizelgesi.html">Zaman Çizelgesi</a>
+          <a href="../blp107-arsivi.html">BLP107 Arşivi</a>
+          <a href="../hakkinda.html">Hakkında</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>

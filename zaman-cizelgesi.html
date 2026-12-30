@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zaman Çizelgesi — Silikon Arşiv</title>
+  <meta name="description" content="1975 Altair 8800'den 2007 iPhone'a kadar teknoloji tarihini değiştiren 8 cihazın kronolojik zaman çizelgesi.">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('silikon-arsiv-theme');
+        var theme = (saved === 'light' || saved === 'dark') ? saved : 'dark';
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-grid-layer" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-ambient-glow bg-glow-2" aria-hidden="true"></div>
+
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg site-navbar" aria-label="Ana gezinme">
+      <div class="container">
+        <a class="navbar-brand brand-mark d-flex align-items-center gap-2" href="index.html">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-title">Silikon Arşiv</span>
+          <span class="brand-tag">EST. 1975</span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 order-lg-3">
+          <button type="button" id="themeToggle" class="theme-toggle-btn" aria-label="Açık veya koyu temaya geç" aria-pressed="false" title="Tema Değiştir">
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <span class="theme-label d-none d-sm-inline">Koyu</span>
+          </button>
+
+          <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Menüyü aç veya kapat">
+            <span class="toggler-line"></span>
+            <span class="toggler-line"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2 justify-content-lg-center" id="mainNav">
+          <ul class="navbar-nav nav-pill-group gap-lg-1 mt-3 mt-lg-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Ana Sayfa</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="zaman-cizelgesi.html">Zaman Çizelgesi</a></li>
+            <li class="nav-item"><a class="nav-link" href="blp107-arsivi.html">BLP107 Arşivi</a></li>
+            <li class="nav-item"><a class="nav-link" href="hakkinda.html">Hakkında</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="eyebrow-badge mb-3">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span>Kronolojik Akış</span>
+          <span class="eyebrow-sep">/</span>
+          <span>1975 — 2007+</span>
+        </div>
+        <h1 class="page-title mb-3">Teknoloji tarihinin <span class="accent-text">kırılma anları.</span></h1>
+        <p class="page-lead mb-0">
+          Odalara sığmayan sistemlerden cebimizdeki dokunmatik bilgisayarlara uzanan 32 yıllık evrimi adım adım takip edin.
+        </p>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="timeline-wrap">
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">1975</span>
+                  <span class="category-chip">Bilgisayar</span>
+                </div>
+                <span class="card-code">ARC-01</span>
+              </div>
+              <h2 class="card-title mb-2">Altair 8800</h2>
+              <p class="text-secondary mb-0">
+                Intel 8080 işlemcili bu kit, büyük kurumların tekelindeki bilgisayar kavramını ilk kez bireysel kullanıcıların masasına taşıdı.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Kişisel bilgisayar (PC) ekosistemini ve ticari yazılım endüstrisinin ilk adımlarını başlattı.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/altair-8800.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">1979</span>
+                  <span class="category-chip">Ses &amp; Müzik</span>
+                </div>
+                <span class="card-code">ARC-02</span>
+              </div>
+              <h2 class="card-title mb-2">Sony Walkman TPS-L2</h2>
+              <p class="text-secondary mb-0">
+                Kayıt özelliğini çıkarıp hafif stereo kulaklıklarla birleşen kasetçalar, müziği taşınabilir bir yaşam biçimine dönüştürdü.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Kulaklık kültürünü doğurdu ve kamusal alanda bireysel medya tüketiminin temelini attı.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/sony-walkman.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">1982</span>
+                  <span class="category-chip">Bilgisayar</span>
+                </div>
+                <span class="card-code">ARC-03</span>
+              </div>
+              <h2 class="card-title mb-2">Commodore 64</h2>
+              <p class="text-secondary mb-0">
+                64 KB belleği, SID ses çipi ve uygun fiyatıyla milyonlarca eve giren efsanevi 8-bit ev bilgisayarı.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Kodlama, demo sahnesi ve ev oyunculuğunu lüks olmaktan çıkarıp bir gençlik kültürü haline getirdi.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/commodore-64.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">1984</span>
+                  <span class="category-chip">Bilgisayar</span>
+                </div>
+                <span class="card-code">ARC-04</span>
+              </div>
+              <h2 class="card-title mb-2">Macintosh 128K</h2>
+              <p class="text-secondary mb-0">
+                Hepsi bir arada kompakt gövdesi, keskin siyah-beyaz ekranı ve fare kontrolüyle komut satırı dönemine güçlü bir alternatif sundu.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Grafik kullanıcı arayüzünü (GUI) yaygınlaştırarak bilgisayarı herkesin kullanabileceği sezgisel bir araca çevirdi.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/macintosh-128k.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">1989</span>
+                  <span class="category-chip">Oyun</span>
+                </div>
+                <span class="card-code">ARC-05</span>
+              </div>
+              <h2 class="card-title mb-2">Nintendo Game Boy</h2>
+              <p class="text-secondary mb-0">
+                Renkli ekranlı rakiplerinden daha düşük güç tüketen donanımı ve kartuş ekosistemiyle uzun soluklu taşınabilir oyun deneyimi sundu.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Taşınabilir oyunculukta ham grafik gücünden ziyade pil ömrü ve erişilebilir tasarımın önemini kanıtladı.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/game-boy.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">2000</span>
+                  <span class="category-chip">Mobil</span>
+                </div>
+                <span class="card-code">ARC-06</span>
+              </div>
+              <h2 class="card-title mb-2">Nokia 3310</h2>
+              <p class="text-secondary mb-0">
+                Değiştirilebilir kapakları, dahili anteni, dayanıklı gövdesi ve Yılan II oyunuyla dünya genelinde 126 milyon adet sattı.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Cep telefonunu iş insanlarına özel bir cihaz olmaktan çıkarıp gündelik ve kişisel bir ikona dönüştürdü.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/nokia-3310.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">2001</span>
+                  <span class="category-chip">Ses &amp; Müzik</span>
+                </div>
+                <span class="card-code">ARC-07</span>
+              </div>
+              <h2 class="card-title mb-2">Apple iPod</h2>
+              <p class="text-secondary mb-0">
+                5 GB sabit disk, FireWire hızlı aktarım ve ikonik kaydırma tekerleğiyle dijital müzik arşivini cebe sığdırdı.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Fiziksel albüm ve CD döneminden dijital müzik kütüphanelerine geçişi hızlandırdı.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/ipod.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+          <div class="timeline-item mb-0">
+            <span class="timeline-node" aria-hidden="true"></span>
+            <article class="glass-panel timeline-card">
+              <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                <div class="d-flex align-items-center gap-3">
+                  <span class="timeline-year">2007</span>
+                  <span class="category-chip">Mobil</span>
+                </div>
+                <span class="card-code">ARC-08</span>
+              </div>
+              <h2 class="card-title mb-2">iPhone 1. Nesil</h2>
+              <p class="text-secondary mb-0">
+                Kapasitif çoklu dokunmatik cam ekranı, tam masaüstü deneyimine yakın web tarayıcısı ve yalın arayüzüyle akıllı telefon tanımını sıfırladı.
+              </p>
+              <div class="timeline-impact">
+                <strong>O dönemde neyi değiştirdi?</strong>
+                Fiziksel tuş takımlarını geri planda bıraktı ve modern mobil uygulama ekonomisinin önünü açtı.
+              </div>
+              <div class="mt-3">
+                <a href="cihazlar/iphone-2007.html" class="inspect-btn text-decoration-none">İncele <span class="inspect-arrow" aria-hidden="true">→</span></a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="pb-5">
+      <div class="container">
+        <div class="mb-4">
+          <span class="detail-card-kicker">50 YILLIK SIÇRAMA</span>
+          <h2 class="section-heading">Dünden Bugüne: Altair 8800 vs. Günümüz Dizüstü Bilgisayarı</h2>
+          <p class="section-sub mb-0">Mikrobilgisayar çağının başlangıcı ile modern taşınabilir sistemler arasındaki temel donanım farkı.</p>
+        </div>
+
+        <div class="archive-table-wrap">
+          <table class="table archive-table align-middle mb-0">
+            <thead>
+              <tr>
+                <th scope="col">Kriter</th>
+                <th scope="col">Altair 8800 (1975)</th>
+                <th scope="col">Günümüz Dizüstü Bilgisayarı (2026)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">İşlemci</th>
+                <td>Intel 8080 (<strong>2 MHz</strong>, tek çekirdek, 8-bit)</td>
+                <td>Çok çekirdekli ARM / x86-64 (<strong>3–5 GHz+</strong>, yapay zekâ birimli)</td>
+              </tr>
+              <tr>
+                <th scope="row">Bellek (RAM)</th>
+                <td>Standart <strong>256 bayt</strong> (64 KB'a kadar artırılabilir)</td>
+                <td><strong>16 GB – 64 GB</strong> birleşik / DDR5 yüksek bant genişliği</td>
+              </tr>
+              <tr>
+                <th scope="row">Ekran</th>
+                <td>Ekran yok; ön panelde yalnızca <strong>kırmızı LED ışıklar</strong></td>
+                <td>Yüksek yenileme hızlı <strong>OLED / Mini-LED</strong> Retina ekranlar</td>
+              </tr>
+              <tr>
+                <th scope="row">Depolama</th>
+                <td>Dahili depolama yok (delikli bant, kaset veya disket)</td>
+                <td><strong>512 GB – 4 TB</strong> ultra hızlı NVMe SSD + bulut depolama</td>
+              </tr>
+              <tr>
+                <th scope="row">Etkileşim</th>
+                <td>Ön paneldeki <strong>ikili (binary) geçiş anahtarları</strong></td>
+                <td>Klavye, hassas dokunmatik yüzey, dokunmatik ekran, sesli komut</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+        <p class="footer-copy mb-0">© 2026 Silikon Arşiv — Koray Sarı <span class="footer-sep">|</span> BLP107 Web Tasarım Temelleri</p>
+        <div class="footer-links d-flex flex-wrap gap-3">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="zaman-cizelgesi.html">Zaman Çizelgesi</a>
+          <a href="blp107-arsivi.html">BLP107 Arşivi</a>
+          <a href="hakkinda.html">Hakkında</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

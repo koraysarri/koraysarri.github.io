@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BLP107 | Web Tasarımının Temelleri</title>
+
+    <style>
+        :root {
+            --bg-page: #0D0D0D;
+            --bg-surface: #161616;
+            --bg-bar: #121212;
+            --border-soft: #2A2A2A;
+            --accent-primary: #F97316;
+            --accent-hover: #FB923C;
+            --accent-soft: rgba(249, 115, 22, 0.14);
+            --accent-border: rgba(249, 115, 22, 0.35);
+            --text-main: #F5F5F4;
+            --text-muted: #A8A29E;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: var(--bg-page);
+            color: var(--text-main);
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1F150E 0%, #121212 100%);
+            color: #FFFFFF;
+            padding: 45px 30px;
+            border-radius: 12px;
+            border: 1px solid #3B281A;
+            border-left: 4px solid var(--accent-primary);
+            margin-bottom: 35px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+            color: #FFFFFF;
+        }
+
+        header p {
+            color: var(--text-muted);
+            line-height: 1.6;
+        }
+
+        .aciklama {
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .aciklama h2 {
+            margin-bottom: 12px;
+            color: var(--accent-primary);
+        }
+
+        .aciklama p {
+            color: var(--text-muted);
+        }
+
+        .bolum-baslik {
+            margin-bottom: 18px;
+            color: var(--accent-primary);
+        }
+
+        .calismalar {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .kart {
+            background-color: var(--bg-surface);
+            padding: 22px;
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--text-main);
+            border: 1px solid var(--border-soft);
+            transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .kart:hover {
+            border-color: var(--accent-primary);
+            background-color: #1C1510;
+            box-shadow: 0 8px 20px rgba(249, 115, 22, 0.12);
+            transform: translateY(-4px);
+        }
+
+        .kart span {
+            color: var(--accent-primary);
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .kart h3 {
+            margin-top: 10px;
+            font-size: 17px;
+            color: var(--text-main);
+        }
+
+        .kart:hover h3 {
+            color: #FFFFFF;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 45px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-soft);
+            color: var(--text-muted);
+            font-size: 14px;
+        }
+
+        .indirme-alani {
+            margin-top: 14px;
+        }
+
+        .indir-btn {
+            display: inline-block;
+            background-color: var(--accent-soft);
+            color: var(--accent-primary);
+            border: 1px solid var(--accent-border);
+            padding: 10px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            transition: all 0.2s ease;
+        }
+
+        .indir-btn:hover {
+            background-color: var(--accent-primary);
+            color: #0D0D0D;
+            border-color: var(--accent-primary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(249, 115, 22, 0.25);
+        }
+
+        @media (max-width: 600px) {
+            .calismalar {
+                grid-template-columns: 1fr;
+            }
+
+            header h1 {
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>BLP107 | Web Tasarımı</h1>
+            <p>Dönem Boyunca Yapılan Çalışmalar | Koray SARI</p>
+        </header>
+
+        <section class="aciklama">
+            <h2>Hoş Geldiniz</h2>
+            <p>
+                Bu web sitesi, BLP107 Web Tasarımı dersi kapsamında
+                dönem boyunca gerçekleştirilen uygulamaları ve
+                çalışmaları bir araya getirmek amacıyla hazırlanmıştır.
+                Aşağıdaki bağlantılardan haftalık çalışmalara
+                ulaşabilirsiniz.
+            </p>
+        </section>
+
+        <h2 class="bolum-baslik">Haftalık Çalışmalar</h2>
+
+        <section class="calismalar">
+
+            <a href="onemli_kelimelerin_anlamlari/index.html" class="kart">
+                <span>2. HAFTA ÖDEVİ</span>
+                <h3>Önemli Kelimelerin Anlamları</h3>
+            </a>
+
+            <a href="html_taglari_ve_etiketleri/index.html" class="kart">
+                <span>2. HAFTA ÖDEVİ</span>
+                <h3>HTML Tagları ve Etiketleri</h3>
+            </a>
+
+            <a href="hafta3/index.html" class="kart">
+                <span>3. HAFTA</span>
+                <h3>Sayfalar Arası Bağlantı Oluşturma ve Görsel Ekleme</h3>
+            </a>
+
+            <a href="kedolar/index.html" class="kart">
+                <span>4. HAFTA ÖDEVİ</span>
+                <h3>Kediler Hakkında Bilgi</h3>
+            </a>
+
+            <a href="hafta4/index.html" class="kart">
+                <span>4. HAFTA</span>
+                <h3>Sayfa İçi CSS Kullanımı</h3>
+            </a>
+
+            <a href="hafta5/Teknoloji_rehberi/index.html" class="kart">
+                <span>5. HAFTA</span>
+                <h3>Harici CSS ile Tüm Sayfalara Stil Uygulama</h3>
+            </a>
+
+            <a href="hafta6/index.html" class="kart">
+                <span>6. HAFTA</span>
+                <h3>Görsellere CSS Uygulama</h3>
+            </a>
+
+            <a href="garaj_35/garaj_35/index.html" class="kart">
+                <span>6. HAFTA ÖDEVİ</span>
+                <h3>Garaj 35 | AI Destekli</h3>
+            </a>
+
+            <a href="hafta7/index.html" class="kart">
+                <span>7. HAFTA</span>
+                <h3>DIV ve ID Kullanımı | AI Destekli</h3>
+            </a>
+
+            <a href="hafta8/index.html" class="kart">
+                <span>8. HAFTA</span>
+                <h3>Bootstrap Kullanımı Uygulama 1 - Portfolyo</h3>
+            </a>
+
+            <a href="hafta8/index2.html" class="kart">
+                <span>8. HAFTA</span>
+                <h3>Bootstrap Kullanımı Uygulama 2 - Nova Watch X1</h3>
+            </a>
+            <a href="appleWorld/index.html" class="kart">
+                <span>8. HAFTA ODEVI</span>
+                <h3>Bootstrap ile Web Sayfası Hazırlama - Apple World</h3>
+            </a>
+            <a href="hafta9/kulup-sitesi/index.html" class="kart">
+                <span>9. HAFTA</span>
+                <h3>Bootstrap Kullanımı 3 - Kulup Sitesi</h3>
+            </a>
+            <a href="hafta9/bir-dilim-mola/index.html" class="kart">
+                <span>9. HAFTA</span>
+                <h3>Bootstrap Kullanımı 4 - Bir Dilim Mola</h3>
+            </a>
+            <a href="hafta10/ispartanin_gulleri/index.html" class="kart">
+                <span>10. HAFTA</span>
+                <h3>Bootstrap Kullanımı 5 - Isparta'nın Gülleri | AI Destekli</h3>
+            </a>
+            <a href="hafta10/responsive_woutbs/index.html" class="kart">
+                <span>10. HAFTA</span>
+                <h3>Bootstrap kullanmadan Responsive | AI Destekli</h3>
+            </a>
+            <a href="hafta10/responsive_wbs/index.html" class="kart">
+                <span>10. HAFTA</span>
+                <h3>Bootstrap ile Responsive </h3>
+            </a>
+            <a href="hafta12/kahve_kosesi/index.html" class="kart">
+                <span>12. HAFTA</span>
+                <h3>Javascript Jquery Uygulaması 1</h3>
+            </a>            
+            <a href="hafta12/kahve_kosesi2/index.html" class="kart">
+                <span>12. HAFTA</span>
+                <h3>Javascript Jquery Uygulaması 2</h3>
+            </a>            
+            <a href="hafta12/kahve_kosesi3/index.html" class="kart">
+                <span>12. HAFTA</span>
+                <h3>Javascript Jquery Uygulaması 3</h3>
+            </a>
+            <a href="uye_kabul/index.html" class="kart">
+                <span>12. HAFTA ODEV</span>
+                <h3>Kayıt Sayfası | AI Destekli</h3>
+            </a>
+            <a href="hafta13/bilgi_yarismasi/index.html" class="kart">
+                <span>13. HAFTA</span>
+                <h3>Bilgi Yarışması</h3>
+            </a>
+            <a href="hafta13/bilgi_yarismasi2/index.html" class="kart">
+                <span>13. HAFTA</span>
+                <h3>Bilgi Yarışması 2</h3>
+            </a>
+            <a href="hafta13/hurmali_cevizli_ekmek/index.html" class="kart">
+                <span>13. HAFTA</span>
+                <h3>Hurmalı Cevizli Ekmek</h3>
+            </a>
+        </a>
+        <a href="hafta14/index.html" class="kart">
+            <span>14. HAFTA</span>
+            <h3>29 Aralık Gününde Olanlar</h3>
+        </a>
+        </section>
+
+        <footer>
+            <p>BLP107 Web Tasarımı | 2026-2027 Eğitim Öğretim Yılı</p>
+            <div class="indirme-alani">
+                <a href="https://github.com/koraysarri/BLP107/releases/download/V1.0/BLP107.zip" class="indir-btn" download>
+                    Tüm Çalışmaları İndir (ZIP - 174,8 MB)
+                </a>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+</html>
